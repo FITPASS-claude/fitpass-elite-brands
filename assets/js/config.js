@@ -20,6 +20,6 @@ window.ELITE_CONFIG = {
     gstin: "07AAGCF0411K1ZX",
     address: "First Floor, Plot No. 02, Block 3E, Jhandewalan Extension, New Delhi, Delhi 110055",
     contactPerson: "Elite Brands Representative",
-    email: "care@elitebrands.co.in",
+    email: "care@elitebrands.club",
   },
 };
