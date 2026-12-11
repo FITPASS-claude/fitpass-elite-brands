@@ -100,7 +100,7 @@ export default async (req) => {
   if (!result.valid) {
     return json(403, {
       ok: false,
-      message: "We couldn't find an active policy with these details. Please check your policy number and mobile, or contact care@elitebrands.in.",
+      message: "We couldn't find an active policy with these details. Please check your policy number and mobile, or contact care@elitebrands.co.in.",
     });
   }
 
