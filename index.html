@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elite Brands by FITPASS — Exclusive health &amp; fitness benefits for policyholders</title>
+  <meta name="description" content="Exclusive offers from FITPASS, Stoga, Salt Theory and BFF — fitness, gear, recovery and nutrition benefits included with your insurance policy." />
+  <meta name="theme-color" content="#14233B" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#offers">Skip to offers</a>
+
+  <!-- Announcement bar -->
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5l5 2v4c0 3.2-2.1 5.6-5 7-2.9-1.4-5-3.8-5-7v-4z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.8 8l1.6 1.6 2.9-3.1" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>Benefits included with your insurance policy, at no extra cost</span>
+      <span class="topbar-right">Need help? <a href="mailto:care@elitebrands.in">care@elitebrands.in</a></span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Elite Brands by FITPASS — home">
+        <img src="assets/img/logo-mark.svg" alt="" width="38" height="38" />
+        <span class="brand-text"><strong>ELITE BRANDS</strong><small>by FITPASS</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#brands">Brands</a>
+        <a href="#offers">Offers</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+      <div class="header-actions">
+        <button class="code-pill" id="headerCode" type="button" hidden>
+          <span>Your code</span><strong id="headerCodeValue"></strong>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3 10.5V4a1.5 1.5 0 011.5-1.5H11" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+        </button>
+        <button class="btn btn-primary btn-sm" id="headerUnlock" type="button">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          Unlock offers
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero banner -->
+    <section class="hero-wrap">
+      <div class="wrap">
+        <div class="hero">
+          <div class="hero-copy">
+            <span class="hero-kicker">Policyholder privileges</span>
+            <h1>Exclusive health &amp; fitness benefits from brands you'll love</h1>
+            <p>Verify your policy once to unlock members-only offers across fitness, gear, recovery and nutrition, then redeem them directly on each brand's website.</p>
+            <div class="hero-actions">
+              <button class="btn btn-gold" id="heroUnlock" type="button">Unlock my offers</button>
+              <a class="btn btn-outline-light" href="#offers">View all offers</a>
+            </div>
+            <ul class="hero-points">
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Verified partner brands</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>One code, every brand</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Takes under a minute</li>
+            </ul>
+          </div>
+
+          <div class="spotlight" aria-roledescription="carousel" aria-label="Featured offers">
+            <div class="spotlight-head">
+              <span class="spotlight-label">Featured offer</span>
+              <div class="spotlight-dots" id="spotDots" role="tablist"></div>
+            </div>
+            <div class="spotlight-body" id="spotBody"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand logo tiles -->
+    <section class="section section-tight" id="brands">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Our partner brands</h2>
+            <p class="sub">Hand-picked names in fitness, performance gear, recovery and nutrition.</p>
+          </div>
+        </div>
+        <div class="logo-row" id="logoRow"></div>
+      </div>
+    </section>
+
+    <!-- Offers -->
+    <section class="section" id="offers">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Exclusive offers</h2>
+            <p class="sub">Available only to eligible policyholders.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Filter offers by category" id="tabs"></div>
+        </div>
+        <div class="offer-grid" id="offerGrid"></div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section-soft" id="how">
+      <div class="wrap">
+        <div class="section-head center">
+          <div>
+            <h2>How it works</h2>
+            <p class="sub">Three simple steps from verification to savings.</p>
+          </div>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 2.8v5.4c0 4.4-2.9 7.7-7 9.8-4.1-2.1-7-5.4-7-9.8V5.8z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.8 12l2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="step-no">Step 1</span>
+            <h3>Verify your policy</h3>
+            <p>Enter your full name, policy number and mobile number. We confirm your eligibility with your insurer.</p>
+          </li>
+          <li>
+            <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.5V6a1.5 1.5 0 011.5-1.5h14A1.5 1.5 0 0120.5 6v2.5a2.5 2.5 0 000 5V18a1.5 1.5 0 01-1.5 1.5H5A1.5 1.5 0 013.5 18v-2.5a2.5 2.5 0 000-5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9.5 9.5l5 5M14.5 9.5l-5 5" stroke="currentColor" stroke-width="0" /><path d="M10 4.5v15" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2 2"/></svg></span>
+            <span class="step-no">Step 2</span>
+            <h3>Get your Elite code</h3>
+            <p>Your personal voucher code appears instantly. Copy it — it works across every partner brand.</p>
+          </li>
+          <li>
+            <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h3l2 10h8.5l2-7H9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10.5" cy="19" r="1.3" fill="currentColor"/><circle cx="17.5" cy="19" r="1.3" fill="currentColor"/></svg></span>
+            <span class="step-no">Step 3</span>
+            <h3>Redeem on the brand's site</h3>
+            <p>Pick an offer and we'll take you to the brand's website. Paste your code at checkout to claim it.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="trust">
+      <div class="wrap trust-grid">
+        <div><strong>Secure verification</strong><span>Your details are used only to confirm eligibility.</span></div>
+        <div><strong>Redeem directly</strong><span>Buy straight from the brand: no middleman checkout.</span></div>
+        <div><strong>Real support</strong><span>Code not working? Our team will sort it out.</span></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap faq-wrap">
+        <div>
+          <h2>Frequently asked questions</h2>
+          <p class="sub">Still stuck? Email <a href="mailto:care@elitebrands.in">care@elitebrands.in</a></p>
+        </div>
+        <div class="faq">
+          <details open><summary>Who can use these offers?</summary><p>Customers with an active, eligible policy from our insurance partner. Your policy number is used only to confirm eligibility.</p></details>
+          <details><summary>Do I have to pay to unlock the offers?</summary><p>No. The benefits come with your policy. You only pay the discounted price to the brand when you buy.</p></details>
+          <details><summary>Where do I use my code?</summary><p>On the brand's own website. Click "Get code" on any offer: we copy your code and open the brand's site so you can paste it at checkout.</p></details>
+          <details><summary>My code isn't working on a brand's website.</summary><p>Check the offer conditions and validity on the card. If it still doesn't apply, email us with the brand name and your code.</p></details>
+          <details><summary>What happens to my details?</summary><p>They're used to verify eligibility and support your redemptions. See our <a href="privacy.html">Privacy Policy</a>.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-about">
+        <a class="brand brand-light" href="#top">
+          <img src="assets/img/logo-mark.svg" alt="" width="38" height="38" />
+          <span class="brand-text"><strong>ELITE BRANDS</strong><small>by FITPASS</small></span>
+        </a>
+        <p>Exclusive health, fitness, recovery and nutrition benefits for policyholders, from brands we trust.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="links">
+          <li><a href="#brands">Partner brands</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p data-company="contactPerson">Elite Brands Representative</p>
+        <p><a data-company-email href="mailto:care@elitebrands.in">care@elitebrands.in</a></p>
+        <p class="addr" data-company="address">First Floor, Plot No. 02, Block 3E, Jhandewalan Extension, New Delhi, Delhi 110055</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <p data-company="legalName">FITPASS ELITE BRANDS PRIVATE LIMITED</p>
+        <p class="kv"><span>CIN</span><b data-company="cin">U86900DL2024PTC435604</b></p>
+        <p class="kv"><span>GSTIN</span><b data-company="gstin">07AAGCF0411K1ZX</b></p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© <span id="year">2026</span> FITPASS Elite Brands Private Limited. All brand names and logos belong to their respective owners. Offers are subject to each brand's terms.</p>
+      <p class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></p>
+    </div>
+  </footer>
+
+  <!-- Unlock modal -->
+  <dialog class="modal" id="unlockModal" aria-labelledby="unlockTitle">
+    <button class="modal-close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+
+    <div id="paneForm">
+      <div class="modal-head">
+        <div class="modal-logos" id="modalLogos"></div>
+        <h2 id="unlockTitle">Unlock your exclusive offers</h2>
+        <p id="unlockSub">Verify your policy to get your Elite code. It takes under a minute.</p>
+      </div>
+      <form class="modal-body" id="unlockForm" novalidate>
+        <div class="field">
+          <label for="fName">Full name</label>
+          <input id="fName" name="name" type="text" autocomplete="name" placeholder="As it appears on your policy" maxlength="80" required />
+          <p class="err" data-err="name"></p>
+        </div>
+        <div class="field">
+          <label for="fPolicy">Policy number</label>
+          <input id="fPolicy" name="policyNumber" type="text" autocomplete="off" spellcheck="false" placeholder="e.g. POL/2026/0012345" maxlength="40" required />
+          <p class="err" data-err="policyNumber"></p>
+        </div>
+        <div class="field">
+          <label for="fMobile">Mobile number</label>
+          <div class="prefix"><span>+91</span><input id="fMobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10-digit mobile number" maxlength="10" required /></div>
+          <p class="err" data-err="mobile"></p>
+        </div>
+        <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <label class="consent"><input type="checkbox" id="fConsent" name="consent" /><span>I agree to share these details with FITPASS Elite Brands and my insurer to verify eligibility, as per the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+        <p class="err" data-err="consent"></p>
+        <p class="err err-form" id="formError" role="alert"></p>
+        <button class="btn btn-primary btn-block" type="submit" id="submitBtn"><span class="btn-label">Unlock offers</span><span class="spinner" aria-hidden="true"></span></button>
+        <p class="secure-note"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Your details are encrypted and never shared with brands.</p>
+      </form>
+    </div>
+
+    <div id="paneSuccess" hidden>
+      <div class="modal-head success">
+        <span class="success-icon"><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h2 id="successTitle">You're verified!</h2>
+        <p>Here's your Elite code. Copy it and use it on any partner brand's website.</p>
+      </div>
+      <div class="modal-body">
+        <div class="ticket">
+          <span class="ticket-label">Your Elite code</span>
+          <span class="ticket-code" id="voucherCode">—</span>
+          <button class="btn btn-ghost btn-sm" id="copyCode" type="button">Copy code</button>
+        </div>
+        <p class="demo-note" id="demoNote" hidden>Preview mode: demo code.</p>
+        <button class="btn btn-primary btn-block" type="button" data-close>Browse offers &amp; redeem</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Code / redeem modal (per brand) -->
+  <dialog class="modal modal-code" id="codeModal" aria-labelledby="codeTitle">
+    <button class="modal-close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <div class="code-head" id="codeHead"></div>
+    <div class="modal-body">
+      <p class="code-offer" id="codeTitle"></p>
+      <p class="code-detail" id="codeDetail"></p>
+      <div class="ticket">
+        <span class="ticket-label">Your code</span>
+        <span class="ticket-code" id="brandCode">—</span>
+        <button class="btn btn-ghost btn-sm" id="copyBrandCode" type="button">Copy code</button>
+      </div>
+      <a class="btn btn-primary btn-block" id="goBrand" href="#" target="_blank" rel="noopener">Go to site</a>
+      <p class="code-hint" id="codeHint">We've opened the brand's website in a new tab. Paste your code at checkout.</p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/brands.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
